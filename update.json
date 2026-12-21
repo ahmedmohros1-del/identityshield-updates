@@ -1,7 +1,7 @@
 {
-  "versionCode": 27,
-  "versionName": "3.4",
-  "apkUrl": "https://ahmedmohros1-del.github.io/identityshield-updates/IdentityShield-3.4.apk",
-  "sha256": "0e9e6b53356e88f8b921e20e57dece99c557e870e1ec26a57f280cdeadd347f1",
-  "notes": "Site data: see the cookies and the storage a site has in this session, and clear them for that site in one action."
+  "versionCode": 28,
+  "versionName": "3.5",
+  "apkUrl": "https://ahmedmohros1-del.github.io/identityshield-updates/IdentityShield-3.5.apk",
+  "sha256": "10d2fdfb737a0b85c994c8362a8752fed4de9e31413801b14a23ac2c5c7758e2",
+  "notes": "Pre-flight fixes: the session number after a new session, bookmarks not following into a new identity, a polling callback that could touch a closed screen, and a document-start flag that described only the last tab."
 }

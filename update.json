@@ -1,7 +1,7 @@
 {
-  "versionCode": 28,
-  "versionName": "3.5",
-  "apkUrl": "https://ahmedmohros1-del.github.io/identityshield-updates/IdentityShield-3.5.apk",
-  "sha256": "10d2fdfb737a0b85c994c8362a8752fed4de9e31413801b14a23ac2c5c7758e2",
-  "notes": "Pre-flight fixes: the session number after a new session, bookmarks not following into a new identity, a polling callback that could touch a closed screen, and a document-start flag that described only the last tab."
+  "versionCode": 29,
+  "versionName": "3.6",
+  "apkUrl": "https://ahmedmohros1-del.github.io/identityshield-updates/IdentityShield-3.6.apk",
+  "sha256": "8c5a63792268b05bda87d69bf085f5521cd817e80d85c8fa19d82809a2ad8eae",
+  "notes": "The session notification now uses the special-use foreground service type, so the system does not remove it, with data-sync kept as a fallback and an honest message if neither is allowed."
 }

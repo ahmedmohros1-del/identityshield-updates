@@ -1,7 +1,0 @@
-{
-  "versionCode": 30,
-  "versionName": "3.7",
-  "apkUrl": "https://ahmedmohros1-del.github.io/identityshield-updates/IdentityShield-3.7.apk",
-  "sha256": "656ba7b178113954d9688649308cb1833e5cbb7b39ded3383a9814836337e4e4",
-  "notes": "Compatibility mode moved into the tools row so the address bar keeps its width, and the dashboard now shows which build is installed."
-}

@@ -1,7 +1,7 @@
 {
-  "versionCode": 36,
-  "versionName": "4.3",
-  "apkUrl": "https://ahmedmohros1-del.github.io/identityshield-updates/IdentityShield-4.3.apk",
-  "sha256": "c1bc42d91d9e41db987a8d1f6ad8fd559ba3d9bd7398c36731472f9d89154e8e",
-  "notes": "When the session ends, the browser closes with it instead of leaving tabs that keep the old session's user agent and page script."
+  "versionCode": 37,
+  "versionName": "4.4",
+  "apkUrl": "https://ahmedmohros1-del.github.io/identityshield-updates/IdentityShield-4.4.apk",
+  "sha256": "dcff4825c8060183bb7d2ed2c06096de11d69ea8eab5e623b4a1722382fd82af",
+  "notes": "إصلاح مسح بيانات الموقع: الكوكيز المحفوظة على مسار فرعي كانت تفضل بعد المسح. وقائمة الحجب بقت جاهزة قبل أول صفحة، وسجل التنزيلات بقى يفتح أسرع."
 }

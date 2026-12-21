@@ -1,7 +1,7 @@
 {
-  "versionCode": 14,
-  "versionName": "2.2",
-  "apkUrl": "https://raw.githubusercontent.com/ahmedmohros1-del/identityshield-updates/main/IdentityShield-2.2.apk",
-  "sha256": "0be0614467fb3f2d1a7b94282d6f2a6b2b0dabaa9ea7685cb0d8aa2ff34e1af7",
+  "versionCode": 15,
+  "versionName": "2.2.1",
+  "apkUrl": "https://ahmedmohros1-del.github.io/identityshield-updates/IdentityShield-2.2.1.apk",
+  "sha256": "af81c0668e5547bf3f52fcecc7b4af75f2a66944adc3e302ad7113ce611731ce",
   "notes": ""
 }

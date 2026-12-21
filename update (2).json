@@ -1,0 +1,7 @@
+{
+  "versionCode": 31,
+  "versionName": "3.8",
+  "apkUrl": "https://ahmedmohros1-del.github.io/identityshield-updates/IdentityShield-3.8.apk",
+  "sha256": "c8d94a859ef0f46d92f6ec1870149ef47726352adebf6861cfbe13bd92cce476",
+  "notes": "A tab whose engine process dies now closes itself and reopens the same page, instead of leaving a blank tab that throws on the next touch."
+}

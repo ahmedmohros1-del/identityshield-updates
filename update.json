@@ -1,7 +1,7 @@
 {
-  "versionCode": 32,
-  "versionName": "3.9",
-  "apkUrl": "https://ahmedmohros1-del.github.io/identityshield-updates/IdentityShield-3.9.apk",
-  "sha256": "87ad57976b3cc34c00f363e9b87678bae4d6fce13d6def57048b7b2a79b95efa",
-  "notes": "A wipe that could hang for ever now ends, delayed work no longer touches a closed screen, the desktop script is built once per session, downloads use the right user agent, and long values no longer push card labels off the edge."
+  "versionCode": 33,
+  "versionName": "4.0",
+  "apkUrl": "https://ahmedmohros1-del.github.io/identityshield-updates/IdentityShield-4.0.apk",
+  "sha256": "a224d0e5848dbf071471897512e60be9c3902a873a8e44989eeaf50d424e4302",
+  "notes": "The session notification can no longer go up for a session that is not open, and the blocked-request counter no longer rewrites settings on every blocked request."
 }

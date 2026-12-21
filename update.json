@@ -1,7 +1,7 @@
 {
-  "versionCode": 19,
-  "versionName": "2.6",
-  "apkUrl": "https://ahmedmohros1-del.github.io/identityshield-updates/IdentityShield-2.6.apk",
-  "sha256": "7bc259abfaeac14bbe29c34db44ec35bef492a66c6ed85f6297129e722fc3e6a",
-  "notes": "Speech voices hidden, network type and speed and battery reported as steady values, motion and orientation events suppressed, colour gamut and dynamic range reported as standard."
+  "versionCode": 20,
+  "versionName": "2.7",
+  "apkUrl": "https://ahmedmohros1-del.github.io/identityshield-updates/IdentityShield-2.7.apk",
+  "sha256": "f389548f67db4a2dacc02e5e1080d8c5da6d7d6badccd6c59f104286984d475d",
+  "notes": "Starting state now always resolves: the dashboard shows STOP while starting, a start that fails falls back to stopped with the reason, and the button can no longer be left disabled."
 }

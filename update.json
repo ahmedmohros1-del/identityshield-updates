@@ -1,7 +1,7 @@
 {
-  "versionCode": 25,
-  "versionName": "3.2",
-  "apkUrl": "https://ahmedmohros1-del.github.io/identityshield-updates/IdentityShield-3.2.apk",
-  "sha256": "71e194d9013f6a9bc4f4a2131df3508b0a9ca4e10c55c8d5468f40a61cbcf0e6",
-  "notes": "Downloads list: every file this browser saved, with the site it came from, when, whether it finished, and the folder it went to."
+  "versionCode": 26,
+  "versionName": "3.3",
+  "apkUrl": "https://ahmedmohros1-del.github.io/identityshield-updates/IdentityShield-3.3.apk",
+  "sha256": "740b85168e74609c3ba5d756daf75124f869f8be19dd3b7245f49db6639899e1",
+  "notes": "Bookmarks inside the session: save the page you are on, open the list, open a page from it, or remove one. Cleared when the session ends."
 }

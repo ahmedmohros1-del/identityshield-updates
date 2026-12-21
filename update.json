@@ -1,7 +1,7 @@
 {
-  "versionCode": 18,
-  "versionName": "2.5",
-  "apkUrl": "https://ahmedmohros1-del.github.io/identityshield-updates/IdentityShield-2.5.apk",
-  "sha256": "fb8b356934288bc114b4be196ff9b084c36e7534e80dca878639db2cf370eb6c",
-  "notes": ""
+  "versionCode": 19,
+  "versionName": "2.6",
+  "apkUrl": "https://ahmedmohros1-del.github.io/identityshield-updates/IdentityShield-2.6.apk",
+  "sha256": "7bc259abfaeac14bbe29c34db44ec35bef492a66c6ed85f6297129e722fc3e6a",
+  "notes": "Speech voices hidden, network type and speed and battery reported as steady values, motion and orientation events suppressed, colour gamut and dynamic range reported as standard."
 }

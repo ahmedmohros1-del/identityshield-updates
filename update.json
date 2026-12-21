@@ -1,7 +1,7 @@
 {
-  "versionCode": 29,
-  "versionName": "3.6",
-  "apkUrl": "https://ahmedmohros1-del.github.io/identityshield-updates/IdentityShield-3.6.apk",
-  "sha256": "8c5a63792268b05bda87d69bf085f5521cd817e80d85c8fa19d82809a2ad8eae",
-  "notes": "The session notification now uses the special-use foreground service type, so the system does not remove it, with data-sync kept as a fallback and an honest message if neither is allowed."
+  "versionCode": 30,
+  "versionName": "3.7",
+  "apkUrl": "https://ahmedmohros1-del.github.io/identityshield-updates/IdentityShield-3.7.apk",
+  "sha256": "656ba7b178113954d9688649308cb1833e5cbb7b39ded3383a9814836337e4e4",
+  "notes": "Compatibility mode moved into the tools row so the address bar keeps its width, and the dashboard now shows which build is installed."
 }

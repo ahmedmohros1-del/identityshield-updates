@@ -1,7 +1,7 @@
 {
-  "versionCode": 35,
-  "versionName": "4.2",
-  "apkUrl": "https://ahmedmohros1-del.github.io/identityshield-updates/IdentityShield-4.2.apk",
-  "sha256": "2f553e7d38c26590f3c86d56d56c04957e30a339f9c1fcb4b174fcfd3e2d21c1",
-  "notes": "The blocklist now loads behind the screen instead of holding the first frame, and change notifications from a background thread are moved to the main thread instead of drawing from the wrong one."
+  "versionCode": 36,
+  "versionName": "4.3",
+  "apkUrl": "https://ahmedmohros1-del.github.io/identityshield-updates/IdentityShield-4.3.apk",
+  "sha256": "c1bc42d91d9e41db987a8d1f6ad8fd559ba3d9bd7398c36731472f9d89154e8e",
+  "notes": "When the session ends, the browser closes with it instead of leaving tabs that keep the old session's user agent and page script."
 }

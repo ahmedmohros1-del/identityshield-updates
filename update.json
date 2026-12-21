@@ -1,7 +1,7 @@
 {
-  "versionCode": 34,
-  "versionName": "4.1",
-  "apkUrl": "https://ahmedmohros1-del.github.io/identityshield-updates/IdentityShield-4.1.apk",
-  "sha256": "5f869f339ea59768a744416313e654873f9e231603b81cead38e707d48a08be3",
-  "notes": "The mode bars are now one line each instead of four, and turning compatibility mode on asks once, with the site named, before it weakens anything."
+  "versionCode": 35,
+  "versionName": "4.2",
+  "apkUrl": "https://ahmedmohros1-del.github.io/identityshield-updates/IdentityShield-4.2.apk",
+  "sha256": "2f553e7d38c26590f3c86d56d56c04957e30a339f9c1fcb4b174fcfd3e2d21c1",
+  "notes": "The blocklist now loads behind the screen instead of holding the first frame, and change notifications from a background thread are moved to the main thread instead of drawing from the wrong one."
 }

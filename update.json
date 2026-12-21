@@ -1,7 +1,7 @@
 {
-  "versionCode": 20,
-  "versionName": "2.7",
-  "apkUrl": "https://ahmedmohros1-del.github.io/identityshield-updates/IdentityShield-2.7.apk",
-  "sha256": "f389548f67db4a2dacc02e5e1080d8c5da6d7d6badccd6c59f104286984d475d",
-  "notes": "Starting state now always resolves: the dashboard shows STOP while starting, a start that fails falls back to stopped with the reason, and the button can no longer be left disabled."
+  "versionCode": 21,
+  "versionName": "2.8",
+  "apkUrl": "https://ahmedmohros1-del.github.io/identityshield-updates/IdentityShield-2.8.apk",
+  "sha256": "bc1daec007a4594f0a915be3c42a40d7f7c73d69875ca0bcc8585bc87a3517cb",
+  "notes": "Per-site compatibility mode: turn off blocking and spoofing for one site from the page itself, with a bar that says so and one tap to undo. Cleared when the session ends."
 }

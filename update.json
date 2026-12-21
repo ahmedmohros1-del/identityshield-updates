@@ -1,7 +1,7 @@
 {
-  "versionCode": 23,
-  "versionName": "3.0",
-  "apkUrl": "https://ahmedmohros1-del.github.io/identityshield-updates/IdentityShield-3.0.apk",
-  "sha256": "8ce2f81202fdf7792439fbad03b537272c62a15e7c8078021372a3abea019b50",
-  "notes": "Find in page: search the page you are on, with a match count and next/previous."
+  "versionCode": 24,
+  "versionName": "3.1",
+  "apkUrl": "https://ahmedmohros1-del.github.io/identityshield-updates/IdentityShield-3.1.apk",
+  "sha256": "8d16ccbc0ad10a0906a42bb05c62638cf4b4f74387cd78676f1a4e8c381e8ed1",
+  "notes": "Desktop mode per site: request the desktop version of one site from the tools row, with a bar that says so and one tap to undo."
 }

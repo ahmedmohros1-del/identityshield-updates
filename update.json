@@ -1,7 +1,7 @@
 {
-  "versionCode": 31,
-  "versionName": "3.8",
-  "apkUrl": "https://ahmedmohros1-del.github.io/identityshield-updates/IdentityShield-3.8.apk",
-  "sha256": "c8d94a859ef0f46d92f6ec1870149ef47726352adebf6861cfbe13bd92cce476",
-  "notes": "A tab whose engine process dies now closes itself and reopens the same page, instead of leaving a blank tab that throws on the next touch."
+  "versionCode": 32,
+  "versionName": "3.9",
+  "apkUrl": "https://ahmedmohros1-del.github.io/identityshield-updates/IdentityShield-3.9.apk",
+  "sha256": "87ad57976b3cc34c00f363e9b87678bae4d6fce13d6def57048b7b2a79b95efa",
+  "notes": "A wipe that could hang for ever now ends, delayed work no longer touches a closed screen, the desktop script is built once per session, downloads use the right user agent, and long values no longer push card labels off the edge."
 }

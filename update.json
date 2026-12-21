@@ -1,7 +1,7 @@
 {
-  "versionCode": 22,
-  "versionName": "2.9",
-  "apkUrl": "https://ahmedmohros1-del.github.io/identityshield-updates/IdentityShield-2.9.apk",
-  "sha256": "f1e73fa38dcd9be8a1442b62137a62c54ec8c113ec5571aafc7e84dcf2f8f642",
-  "notes": "Session check now tests every patched function and measures the surfaces added in 2.6, plus the storage quota is reported as a fixed value."
+  "versionCode": 23,
+  "versionName": "3.0",
+  "apkUrl": "https://ahmedmohros1-del.github.io/identityshield-updates/IdentityShield-3.0.apk",
+  "sha256": "8ce2f81202fdf7792439fbad03b537272c62a15e7c8078021372a3abea019b50",
+  "notes": "Find in page: search the page you are on, with a match count and next/previous."
 }
